@@ -31,7 +31,7 @@ The dashboard consists of four analytical pages:
 
 - Total Customers: 7k
 - Churn Rate: 26.6%
-- Churned Customers: 2k
+- Churned Customers: 1.87k
 - Active Customers: 5.16k
 - Average Monthly charges: 64.80
 - Average Tenure: 32.42
@@ -55,13 +55,14 @@ The dashboard consists of four analytical pages:
 - Encourage longer-term contracts where appropriate.
 - Monitor payment methods and customer behavior for early churn signals.
 
-##  Project Files
+## Project Files
 
-- `CustomerChurnAnalysis.pdf` — Complete dashboard
+- `CustomerChurnAnalysis.pbix` — Power BI dashboard file
+- `CustomerChurnAnalysis.pdf` — Complete dashboard export
+- `WA_Fn-UseC_-Telco-Customer-Churn.csv` — Dataset used for the analysis
 - `README.md` — Project documentation
-
+  
 ##  Author
 
 Zoya Ashraf 
-
 Aspiring Data Analyst
